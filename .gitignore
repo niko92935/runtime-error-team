@@ -1,0 +1,16 @@
+# dependencies & tooling
+node_modules/
+.netlify/
+.netlify-cli/
+
+# editor / OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+
+# local env
+.env
+.env.*

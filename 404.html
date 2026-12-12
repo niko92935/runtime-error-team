@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>404 — Runtime_Error</title>
+<meta name="robots" content="noindex" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230a0a0b'/><circle cx='50' cy='50' r='18' fill='%23d6ff3f'/></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #0a0a0b;
+    --line: #1e1e21;
+    --text: #f2f2ef;
+    --muted: #8b8b8f;
+    --accent: #e34b91;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    min-height: 100svh;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Inter", "Segoe UI", sans-serif;
+    display: grid;
+    place-items: center;
+    padding: 32px;
+    overflow: hidden;
+  }
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background: radial-gradient(700px 400px at 70% -10%, rgba(227, 75, 145, .14), transparent 60%);
+  }
+  main { position: relative; max-width: 760px; width: 100%; }
+  .label {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 12px;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  h1 {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: clamp(90px, 22vw, 220px);
+    line-height: .84;
+    letter-spacing: -.06em;
+    font-weight: 600;
+    color: transparent;
+    -webkit-text-stroke: 1.5px rgba(242, 242, 239, .6);
+    margin: 18px 0 26px;
+  }
+  p { color: var(--muted); font-weight: 300; max-width: 44ch; margin-bottom: 34px; }
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 15px;
+    color: var(--text);
+    text-decoration: none;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 11px 22px;
+    transition: border-color .25s ease, background .25s ease, color .25s ease;
+  }
+  a:hover { border-color: var(--accent); background: var(--accent); color: var(--bg); }
+  .foot {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    border-top: 1px solid var(--line);
+    padding: 20px 32px;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+</style>
+</head>
+<body>
+<main>
+  <span class="label">// Error 404</span>
+  <h1>404</h1>
+  <p>This page hit a runtime error we couldn't catch. The route does not exist — let's get you back to the team.</p>
+  <a href="/">Back to home ↗</a>
+</main>
+<footer class="foot">
+  <span>© 2026 Runtime_Error</span>
+  <span>Runtime_Error — page not found</span>
+</footer>
+</body>
+</html>
